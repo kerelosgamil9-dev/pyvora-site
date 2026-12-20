@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pyvora — محرر أكواد متعدد اللغات</title>
+    <meta
+      name="description"
+      content="Pyvora محرر أكواد متعدد اللغات يدعم Python وHTML وCSS وJavaScript وC++ وKotlin لتجربة كتابة وتطوير سريعة ومريحة."
+    />
+    <link rel="icon" type="image/jpeg" href="Pyvora.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="hero">
+        <div class="hero-content">
+          <span class="badge">الإصدار v1.0 متاح الآن</span>
+          <h1>Pyvora</h1>
+          <p class="subtitle">
+            محرر أكواد متعدد اللغات يدعم Python وKotlin و<bdi dir="ltr">C++</bdi> وJavaScript وHTML وCSS.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary">تحميل التطبيق</a>
+            <a href="#code-examples" class="btn btn-secondary">أمثلة الأكواد</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="Pyvora.jpg"
+            alt="شعار محرر الأكواد Pyvora"
+            class="hero-logo"
+          />
+        </div>
+      </header>
+
+      <main>
+        <section
+          id="code-examples"
+          class="card code-section"
+          aria-labelledby="examples-heading"
+        >
+          <div class="section-head">
+            <h2 id="examples-heading">اللغات المدعومة وأمثلة الكود</h2>
+            <p>
+              اكتب اسمك مرة واحدة في خانة التجربة، ثم جرّب تشغيل أو نسخ أي كود
+              تحت لغته مباشرة.
+            </p>
+          </div>
+
+          <div class="global-name-bar">
+            <label for="global-name">اسم التجربة:</label>
+            <input
+              type="text"
+              id="global-name"
+              placeholder="اكتب اسمك"
+            />
+          </div>
+
+          <div class="langs-stack">
+            <!-- Python -->
+            <article class="lang-card" data-file="hello.py">
+              <div class="lang-card-head">
+                <div class="lang-title">
+                  <span class="lang-icon py" aria-hidden="true">Py</span>
+                  <div>
+                    <h3>Python</h3>
+                    <span class="lang-desc">أتمتة، ويب، وأدوات سريعة</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <button type="button" class="mini-btn run-btn">تشغيل</button>
+                  <button type="button" class="mini-btn copy-btn">نسخ</button>
+                </div>
+              </div>
+              <pre class="code-box" dir="ltr"><code><span class="tok-var">name</span> <span class="tok-op">=</span> <span class="tok-fn">input</span>(<span class="tok-str">"ما اسمك؟ "</span>)
+<span class="tok-fn">print</span>(<span class="tok-str">f"أهلاً بك يا {<span class="tok-var">name</span>} في Pyvora"</span>)</code></pre>
+              <div class="output-line" hidden></div>
+            </article>
+
+            <!-- Kotlin -->
+            <article class="lang-card" data-file="Main.kt">
+              <div class="lang-card-head">
+                <div class="lang-title">
+                  <span class="lang-icon kt" aria-hidden="true">Kt</span>
+                  <div>
+                    <h3>Kotlin</h3>
+                    <span class="lang-desc">تطبيقات أندرويد ومشاريع حديثة</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <button type="button" class="mini-btn run-btn">تشغيل</button>
+                  <button type="button" class="mini-btn copy-btn">نسخ</button>
+                </div>
+              </div>
+              <pre class="code-box" dir="ltr"><code><span class="tok-kw">fun</span> <span class="tok-fn">main</span>() {
+    <span class="tok-fn">print</span>(<span class="tok-str">"ما اسمك؟ "</span>)
+    <span class="tok-kw">val</span> <span class="tok-var">name</span> <span class="tok-op">=</span> <span class="tok-fn">readLine</span>() <span class="tok-op">?:</span> <span class="tok-str">""</span>
+    <span class="tok-fn">println</span>(<span class="tok-str">"أهلاً بك يا $<span class="tok-var">name</span> في Pyvora"</span>)
+}</code></pre>
+              <div class="output-line" hidden></div>
+            </article>
+
+            <!-- C++ -->
+            <article class="lang-card" data-file="main.cpp">
+              <div class="lang-card-head">
+                <div class="lang-title">
+                  <span class="lang-icon cpp" aria-hidden="true">C++</span>
+                  <div>
+                    <h3><bdi dir="ltr">C++</bdi></h3>
+                    <span class="lang-desc">أداء عالٍ، أنظمة، وألعاب 3D</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <button type="button" class="mini-btn run-btn">تشغيل</button>
+                  <button type="button" class="mini-btn copy-btn">نسخ</button>
+                </div>
+              </div>
+              <pre class="code-box" dir="ltr"><code><span class="tok-meta">#include &lt;iostream&gt;</span>
+<span class="tok-meta">#include &lt;string&gt;</span>
+<span class="tok-kw">using namespace</span> std;
+
+<span class="tok-kw">int</span> <span class="tok-fn">main</span>() {
+    <span class="tok-kw">string</span> <span class="tok-var">name</span>;
+    cout <span class="tok-op">&lt;&lt;</span> <span class="tok-str">"ما اسمك؟ "</span>;
+    <span class="tok-fn">getline</span>(cin, <span class="tok-var">name</span>);
+    cout <span class="tok-op">&lt;&lt;</span> <span class="tok-str">"أهلاً بك يا "</span> <span class="tok-op">&lt;&lt;</span> <span class="tok-var">name</span> <span class="tok-op">&lt;&lt;</span> <span class="tok-str">" في Pyvora\n"</span>;
+    <span class="tok-kw">return</span> <span class="tok-num">0</span>;
+}</code></pre>
+              <div class="output-line" hidden></div>
+            </article>
+
+            <!-- JavaScript -->
+            <article class="lang-card" data-file="app.js">
+              <div class="lang-card-head">
+                <div class="lang-title">
+                  <span class="lang-icon js" aria-hidden="true">JS</span>
+                  <div>
+                    <h3>JavaScript</h3>
+                    <span class="lang-desc">تفاعلية الويب والواجهات</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <button type="button" class="mini-btn run-btn">تشغيل</button>
+                  <button type="button" class="mini-btn copy-btn">نسخ</button>
+                </div>
+              </div>
+              <pre class="code-box" dir="ltr"><code><span class="tok-kw">const</span> <span class="tok-var">name</span> <span class="tok-op">=</span> <span class="tok-fn">prompt</span>(<span class="tok-str">"ما اسمك؟"</span>) <span class="tok-op">||</span> <span class="tok-str">""</span>;
+console.<span class="tok-fn">log</span>(<span class="tok-str">`أهلاً بك يا ${<span class="tok-var">name</span>} في Pyvora`</span>);</code></pre>
+              <div class="output-line" hidden></div>
+            </article>
+
+            <!-- HTML -->
+            <article class="lang-card" data-file="index.html">
+              <div class="lang-card-head">
+                <div class="lang-title">
+                  <span class="lang-icon html" aria-hidden="true">H</span>
+                  <div>
+                    <h3>HTML</h3>
+                    <span class="lang-desc">بنية الصفحات والعناصر</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <button type="button" class="mini-btn run-btn">تشغيل</button>
+                  <button type="button" class="mini-btn copy-btn">نسخ</button>
+                </div>
+              </div>
+              <pre class="code-box" dir="ltr"><code><span class="tok-tag">&lt;label</span> <span class="tok-attr">for</span>=<span class="tok-str">"name"</span><span class="tok-tag">&gt;</span>ما اسمك؟<span class="tok-tag">&lt;/label&gt;</span>
+<span class="tok-tag">&lt;input</span> <span class="tok-attr">id</span>=<span class="tok-str">"name"</span> <span class="tok-attr">type</span>=<span class="tok-str">"text"</span><span class="tok-tag">&gt;</span>
+<span class="tok-tag">&lt;p&gt;</span>أهلاً بك في Pyvora<span class="tok-tag">&lt;/p&gt;</span></code></pre>
+              <div class="output-line" hidden></div>
+            </article>
+
+            <!-- CSS -->
+            <article class="lang-card" data-file="style.css">
+              <div class="lang-card-head">
+                <div class="lang-title">
+                  <span class="lang-icon css" aria-hidden="true">C</span>
+                  <div>
+                    <h3>CSS</h3>
+                    <span class="lang-desc">الألوان، الخطوط، والتنسيق</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <button type="button" class="mini-btn run-btn">تشغيل</button>
+                  <button type="button" class="mini-btn copy-btn">نسخ</button>
+                </div>
+              </div>
+              <pre class="code-box" dir="ltr"><code><span class="tok-sel">.welcome</span> {
+  <span class="tok-attr">color</span>: <span class="tok-val">#a5b4fc</span>;
+  <span class="tok-attr">font-weight</span>: <span class="tok-num">700</span>;
+  <span class="tok-attr">background</span>: <span class="tok-val">#171c26</span>;
+}</code></pre>
+              <div class="output-line" hidden></div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          id="download"
+          class="card download-section"
+          aria-labelledby="download-heading"
+        >
+          <h2 id="download-heading">تحميل تطبيق Pyvora</h2>
+          <p class="download-meta">
+            v1.0 &bull; ~37 MB &bull; يدعم Kotlin و<bdi dir="ltr">C++</bdi>
+          </p>
+          <!-- استبدل الرابط التالي برابط التحميل المباشر -->
+          <a href="https://github.com/kerelosgamil9-dev/Pyvora-Download/releases/download/v1.0/Pyvora.apk" class="btn btn-primary" download>
+            تحميل Pyvora الآن
+          </a>
+        </section>
+
+        <section
+          id="feedback"
+          class="card feedback-section"
+          aria-labelledby="feedback-heading"
+        >
+          <div class="section-head">
+            <h2 id="feedback-heading">الشكاوى والمقترحات</h2>
+            <p class="complaint-text">
+              أرسل ملاحظتك أو اقتراحك لتطوير Pyvora.
+            </p>
+          </div>
+
+          <form
+            action="https://formspree.io/f/xoewdqjd"
+            method="post"
+            class="feedback-form"
+          >
+            <input
+              type="text"
+              name="_gotcha"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+              class="honeypot"
+            />
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="username">الاسم (الثنائي أو الكامل)</label>
+                <input
+                  id="username"
+                  type="text"
+                  required
+                  placeholder="اكتب اسمك"
+                  name="username"
+                />
+              </div>
+
+              <div class="field">
+                <label for="email">البريد الإلكتروني</label>
+                <input
+                  id="email"
+                  type="email"
+                  required
+                  placeholder="name@example.com"
+                  name="email"
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="complaint">الشكوى أو الاقتراح</label>
+              <textarea
+                name="complaint"
+                id="complaint"
+                rows="3"
+                placeholder="اكتب تفاصيل المشكلة أو الميزة..."
+              ></textarea>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="rating">التقييم (1 - 10)</label>
+                <input
+                  id="rating"
+                  type="number"
+                  name="rating"
+                  placeholder="10"
+                  min="1"
+                  max="10"
+                />
+              </div>
+
+              <div class="field">
+                <label for="country">الدولة</label>
+                <select name="country" id="country">
+                  <option value="eg">مصر</option>
+                  <option value="sa">السعودية</option>
+                  <option value="ae">الإمارات</option>
+                  <option value="kw">الكويت</option>
+                  <option value="ma">المغرب</option>
+                  <option value="sd">السودان</option>
+                  <option value="dz">الجزائر</option>
+                  <option value="iq">العراق</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="fieldset-group">
+              <legend>نظام التشغيل</legend>
+              <div class="options-row">
+                <label class="choice-pill" for="and">
+                  <input id="and" type="radio" name="os" value="android" />
+                  <span>Android</span>
+                </label>
+                <label class="choice-pill" for="ios">
+                  <input id="ios" type="radio" name="os" value="ios" />
+                  <span>iOS</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="fieldset-group">
+              <legend>لغات مستقبلية مقترحة</legend>
+              <div class="options-row">
+                <label class="choice-pill" for="java">
+                  <input id="java" type="checkbox" name="future_langs" value="java" />
+                  <span>Java</span>
+                </label>
+                <label class="choice-pill" for="csharp">
+                  <input id="csharp" type="checkbox" name="future_langs" value="c#" />
+                  <span>C#</span>
+                </label>
+                <label class="choice-pill" for="go">
+                  <input id="go" type="checkbox" name="future_langs" value="go" />
+                  <span>Go</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">إرسال</button>
+              <button type="reset" class="btn btn-secondary">مسح</button>
+            </div>
+
+            <div
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Pyvora — محرر أكواد متعدد اللغات</p>
+        <p class="footer-note">جميع الحقوق محفوظة &copy; Pyvora</p>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        const nameInput = document.getElementById("global-name");
+
+        document.querySelectorAll(".lang-card").forEach((card) => {
+          const fileName = card.dataset.file || "code";
+          const codeEl = card.querySelector("code");
+          const runBtn = card.querySelector(".run-btn");
+          const copyBtn = card.querySelector(".copy-btn");
+          const outputEl = card.querySelector(".output-line");
+
+          if (runBtn && outputEl) {
+            runBtn.addEventListener("click", () => {
+              const userName = nameInput ? nameInput.value.trim() : "";
+              outputEl.hidden = false;
+              outputEl.textContent = userName
+                ? `${fileName}: أهلاً بك يا ${userName} في Pyvora`
+                : `${fileName}: أهلاً بك في Pyvora`;
+            });
+          }
+
+          if (copyBtn && codeEl) {
+            copyBtn.addEventListener("click", async () => {
+              try {
+                await navigator.clipboard.writeText(codeEl.textContent);
+                copyBtn.textContent = "تم ✓";
+                setTimeout(() => {
+                  copyBtn.textContent = "نسخ";
+                }, 1400);
+              } catch {
+                copyBtn.textContent = "خطأ";
+                setTimeout(() => {
+                  copyBtn.textContent = "نسخ";
+                }, 1400);
+              }
+            });
+          }
+        });
+
+        const form = document.querySelector('form[action*="formspree.io"]');
+        const statusBox = document.getElementById("form-status");
+        if (!form || !statusBox) return;
+
+        form.addEventListener("submit", async function (event) {
+          event.preventDefault();
+          const submitBtn = form.querySelector('button[type="submit"]');
+          const originalLabel = submitBtn ? submitBtn.textContent : "إرسال";
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = "جاري الإرسال...";
+          }
+          statusBox.hidden = true;
+          statusBox.className = "form-status";
+
+          try {
+            const response = await fetch(form.action, {
+              method: form.method || "POST",
+              body: new FormData(form),
+              headers: { Accept: "application/json" },
+            });
+            if (response.ok) {
+              form.reset();
+              statusBox.classList.add("is-success");
+              statusBox.textContent = "شكرًا لك! تم إرسال رسالتك بنجاح.";
+              statusBox.hidden = false;
+            } else {
+              statusBox.classList.add("is-error");
+              statusBox.textContent = "تعذّر الإرسال حاليًا، حاول مرة أخرى.";
+              statusBox.hidden = false;
+            }
+          } catch {
+            statusBox.classList.add("is-error");
+            statusBox.textContent = "مشكلة في الاتصال بالإنترنت.";
+            statusBox.hidden = false;
+          } finally {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalLabel;
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
