@@ -8,6 +8,14 @@
       name="description"
       content="Pyvora محرر أكواد متعدد اللغات مجاني بالكامل يدعم Python وHTML وCSS وJavaScript وC++ وKotlin، بدون إعلانات إجبارية (إعلانات اختيارية للدعم في القائمة الجانبية ☰)."
     />
+    <!-- Open Graph للمشاركة على واتساب وتيليجرام والسوشيال -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pyvora — محرر أكواد متعدد اللغات" />
+    <meta
+      property="og:description"
+      content="مجاني بالكامل، يدعم Python وKotlin وC++ وJS وHTML وCSS، وبدون إعلانات إجبارية."
+    />
+    <meta property="og:image" content="Pyvora.jpg" />
     <link rel="icon" type="image/jpeg" href="Pyvora.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -42,6 +50,7 @@
       </header>
 
       <main>
+        <!-- قسم ليه Pyvora -->
         <section
           id="why-pyvora"
           class="card perks-section"
@@ -100,6 +109,31 @@
           </div>
         </section>
 
+        <!-- قسم قصة التطوير والدعم -->
+        <section
+          id="story"
+          class="card story-section"
+          aria-labelledby="story-heading"
+        >
+          <div class="section-head">
+            <span class="story-tag">مشروع مستقل</span>
+            <h2 id="story-heading">قصة تطوير Pyvora</h2>
+            <p>
+              Pyvora نتيجة أكتر من 4 شهور من الشغل والتجربة والتطوير المستمر
+              عشان نطلع محرر أكواد عربي ومريح يناسب الطلبة والمبرمجين من غير
+              تعقيد ولا إعلانات تخرب التركيز.
+            </p>
+          </div>
+          <div class="story-box">
+            <p>
+              <strong>إزاي تدعم استمرار التحديثات؟</strong> لو التطبيق عجبك
+              وساعدك، تقدر تشاهد إعلان دعم اختياري (30 ثانية) من جوه القائمة
+              الجانبية (☰) — ده اختياري 100% ومش هيوقفلك أي ميزة لو معملتوش.
+            </p>
+          </div>
+        </section>
+
+        <!-- قسم اللغات والأمثلة -->
         <section
           id="code-examples"
           class="card code-section"
@@ -261,6 +295,48 @@ console.<span class="tok-fn">log</span>(<span class="tok-str">`أهلاً بك �
           </div>
         </section>
 
+        <!-- قسم خريطة الطريق والتحديثات -->
+        <section
+          id="roadmap"
+          class="card roadmap-section"
+          aria-labelledby="roadmap-heading"
+        >
+          <div class="section-head">
+            <h2 id="roadmap-heading">سجل التحديثات وخريطة الطريق</h2>
+            <p>خطوات التطوير الحالية والقادمة بناءً على اقتراحات المستخدمين.</p>
+          </div>
+
+          <div class="roadmap-list">
+            <div class="roadmap-item is-done">
+              <span class="roadmap-badge">متاح الآن • v1.0</span>
+              <h3>الإطلاق الأول</h3>
+              <p>
+                دعم كامل لـ Python وKotlin وC++ وJavaScript وHTML وCSS مع واجهة
+                مريحة وخفيفة.
+              </p>
+            </div>
+
+            <div class="roadmap-item is-next">
+              <span class="roadmap-badge">قريبًا</span>
+              <h3>تحسينات الأداء والتخصيص</h3>
+              <p>
+                تسريع فتح الملفات، ثيمات إضافية للمحرر، وتحسينات بناءً على
+                الشكاوى والمقترحات.
+              </p>
+            </div>
+
+            <div class="roadmap-item is-planned">
+              <span class="roadmap-badge">مقترح</span>
+              <h3>لغات مستقبلية</h3>
+              <p>
+                دراسة إضافة لغات جديدة مثل Java أو C# أو Go حسب تصويتكم في
+                النموذج بالأسفل.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- قسم التحميل والمشاركة -->
         <section
           id="download"
           class="card download-section"
@@ -271,12 +347,22 @@ console.<span class="tok-fn">log</span>(<span class="tok-str">`أهلاً بك �
             v1.0 &bull; ~37 MB &bull; يدعم Kotlin و<bdi dir="ltr">C++</bdi> &bull;
             مجاني بدون إعلانات إجبارية
           </p>
-          <!-- استبدل الرابط التالي برابط التحميل المباشر -->
-          <a href="https://github.com/kerelosgamil9-dev/Pyvora-Download/releases/download/v1.0/Pyvora.apk" class="btn btn-primary" download>
-            تحميل Pyvora الآن
-          </a>
+          <div class="download-actions">
+            <a
+              href="https://github.com/kerelosgamil9-dev/Pyvora-Download/releases/download/v1.0/Pyvora.apk"
+              class="btn btn-primary"
+              download
+            >
+              تحميل Pyvora الآن
+            </a>
+            <button type="button" id="share-site-btn" class="btn btn-secondary">
+              نسخ رابط الموقع للمشاركة
+            </button>
+          </div>
+          <p id="share-feedback" class="share-feedback" hidden></p>
         </section>
 
+        <!-- قسم الشكاوى والمقترحات -->
         <section
           id="feedback"
           class="card feedback-section"
@@ -457,6 +543,24 @@ console.<span class="tok-fn">log</span>(<span class="tok-str">`أهلاً بك �
             });
           }
         });
+
+        const shareBtn = document.getElementById("share-site-btn");
+        const shareFeedback = document.getElementById("share-feedback");
+        if (shareBtn && shareFeedback) {
+          shareBtn.addEventListener("click", async () => {
+            try {
+              await navigator.clipboard.writeText(window.location.href);
+              shareFeedback.hidden = false;
+              shareFeedback.textContent = "تم نسخ رابط الموقع! شكرًا لمشاركتك.";
+              setTimeout(() => {
+                shareFeedback.hidden = true;
+              }, 2200);
+            } catch {
+              shareFeedback.hidden = false;
+              shareFeedback.textContent = "تعذّر النسخ التلقائي، انسخ الرابط من المتصفح.";
+            }
+          });
+        }
 
         const form = document.querySelector('form[action*="formspree.io"]');
         const statusBox = document.getElementById("form-status");
